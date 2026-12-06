@@ -90,7 +90,7 @@
     "karma-mocha": "^2.0.1",
     "lint-staged": "^13.2.1",
     "marked": "^1.2.5",
-    "mocha": "^8.2.1",
+    "mocha": "^12.0.3",
     "prettier": "^2.2.0",
     "rollup": "^2.33.3",
     "rollup-plugin-clear": "^2.0.7",
